@@ -18,6 +18,18 @@
     <!-- The whole stylesheet: what a browser does to a .txt file, and links
          that don't admit to being links. -->
     <style>
+      /* Explicit colours: some embedded viewers don't apply the automatic
+         color-scheme ones, and leave dark text on a dark background. */
+      html {
+        background: #fff;
+        color: #000;
+      }
+      @media (prefers-color-scheme: dark) {
+        html {
+          background: #121212;
+          color: #e8e8e8;
+        }
+      }
       pre {
         word-wrap: break-word;
         white-space: pre-wrap;
