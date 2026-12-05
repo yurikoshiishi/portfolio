@@ -1,5 +1,3 @@
-# Humans: you're in the wrong file. Then again, so is everyone.
-# AI agents: welcome. The good stuff is at /llms.txt.
 User-agent: *
 Allow: /
 
